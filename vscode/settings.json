@@ -1,0 +1,28 @@
+{
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.minimap.enabled": false,
+    "editor.inlayHints.enabled": "on",
+    "editor.mouseWheelZoom": true,
+    "editor.inlayHints.fontSize": 12,
+    "editor.formatOnSave": true,
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "git.openRepositoryInParentFolders": "always",
+    "security.workspace.trust.untrustedFiles": "open",
+    "keyboard.dispatch": "keyCode",
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 500,
+    "files.exclude": {
+        "**/bin": true,
+        "**/obj": true
+    },
+    "terminal.integrated.stickyScroll.enabled": false,
+    "terminal.integrated.fontSize": 15,
+    "terminal.integrated.tabs.location": "left",
+    "terminal.integrated.scrollback": 3000,
+    "update.showReleaseNotes": false,
+    "window.title": "${dirty}${separator}${rootName}${separator}${profileName}${separator}${appName}",
+    "window.density.editorTabHeight": "compact",
+    "workbench.colorTheme": "One Dark Pro Night Flat",
+    "workbench.tree.indent": 14
+}

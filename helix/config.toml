@@ -1,0 +1,66 @@
+# theme = "base16_default_dark"
+theme = "zr-custom"
+
+[editor]
+auto-save = true
+line-number = "relative"
+cursorline = true
+true-color = true
+insert-final-newline = false
+bufferline = "always"
+# end-of-line-diagnostics = "hint"
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+# Only works for nightly build
+[editor.inline-diagnostics]
+cursor-line = "hint"
+other-lines = "error"
+
+# This video very useful for keybinds etc: https://www.youtube.com/watch?v=PcUjMFYSgjM
+[keys.normal]
+y = [":clipboard-yank", "yank"]
+p = "paste_before"
+P = "paste_after"
+C-j = ["extend_to_line_bounds", "delete_selection", "paste_after"]
+C-k = [
+    "extend_to_line_bounds",
+    "delete_selection",
+    "move_line_up",
+    "paste_before",
+]
+C-l = ["insert_mode", "insert_newline", "normal_mode"]
+
+[keys.normal.space]
+f = "file_picker_in_current_directory"
+F = "file_picker"
+i = ":toggle lsp.display-inlay-hints"
+o = ":sh gh browse"
+# Below might work in a more recent version. See https://github.com/helix-editor/helix/pull/12527
+#B = ":sh echo %{git blame -L %{cursor_line},+1 %{buffer_name}}" # print the current line's git blame information to the statusline
+
+[editor.lsp]
+display-inlay-hints = false
+display-messages = true # show LSP messages in the status line
+
+[editor.statusline]
+left = [
+    "mode",
+    "spinner",
+    "file-name",
+    "read-only-indicator",
+    "file-modification-indicator",
+]
+center = ["version-control"]
+right = ["diagnostics", "position", "position-percentage", "register", "spacer"]
+
+[editor.indent-guides]
+character = "╎"
+render = true
+
+[editor.file-picker]
+hidden = false
+

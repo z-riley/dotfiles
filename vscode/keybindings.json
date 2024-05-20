@@ -1,0 +1,12 @@
+[
+    {
+        "key": "ctrl+'",
+        "command": "workbench.action.togglePanel",
+        "when": "!panelVisible"
+    },
+    {
+        "key": "ctrl+'",
+        "command": "workbench.action.closePanel",
+        "when": "panelVisible"
+    }
+]

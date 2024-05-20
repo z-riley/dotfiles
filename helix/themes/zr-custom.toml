@@ -1,0 +1,192 @@
+# zr-custom: mirrors the VS Code theme "One Dark Pro Night Flat".
+# Source of truth: zhuangtongfa.material-theme 3.20.2,
+#   themes/OneDark-Pro-night-flat.json (colors + tokenColors).
+
+"comment" = { fg = "comment" }
+"comment.block.documentation" = { fg = "comment" }
+
+"string" = { fg = "green" }
+"string.regexp" = { fg = "cyan" }
+"string.special" = { fg = "cyan" }
+
+"constant" = { fg = "orange" }
+"constant.builtin" = { fg = "orange" }
+"constant.numeric" = { fg = "orange" }
+"constant.character" = { fg = "orange" }
+"constant.character.escape" = { fg = "cyan" }
+
+"type" = { fg = "yellow" }
+"type.builtin" = { fg = "purple" }
+"type.enum.variant" = { fg = "cyan" }
+"constructor" = { fg = "yellow" }
+
+"function" = { fg = "blue" }
+"function.method" = { fg = "blue" }
+"function.builtin" = { fg = "cyan" }
+"function.macro" = { fg = "orange" }
+"function.special" = { fg = "orange" }
+
+"keyword" = { fg = "purple" }
+"keyword.control" = { fg = "purple" }
+"keyword.control.import" = { fg = "purple" }
+"keyword.directive" = { fg = "purple" }
+"keyword.function" = { fg = "purple" }
+"keyword.storage" = { fg = "purple" }
+"keyword.storage.type" = { fg = "purple" }
+"keyword.storage.modifier" = { fg = "purple" }
+"keyword.operator" = { fg = "purple" }
+
+"operator" = { fg = "purple" }
+
+"namespace" = { fg = "yellow" }
+"label" = { fg = "red" }
+"special" = { fg = "blue" }
+
+"tag" = { fg = "red" }
+"tag.builtin" = { fg = "red" }
+"attribute" = { fg = "orange" }
+
+"punctuation" = { fg = "fg" }
+"punctuation.delimiter" = { fg = "fg" }
+"punctuation.bracket" = { fg = "fg" }
+"punctuation.special" = { fg = "purple" }
+
+"variable" = { fg = "red" }
+"variable.parameter" = { fg = "red" }
+"variable.builtin" = { fg = "yellow" }
+"variable.other.member" = { fg = "red" }
+"variable.other.member.private" = { fg = "red" }
+
+"markup.heading" = { fg = "red", modifiers = ["bold"] }
+"markup.heading.marker" = { fg = "blue" }
+"markup.bold" = { fg = "orange", modifiers = ["bold"] }
+"markup.italic" = { fg = "purple", modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "purple", modifiers = ["underlined"] }
+"markup.link.text" = { fg = "blue" }
+"markup.link.label" = { fg = "cyan" }
+"markup.raw" = { fg = "green" }
+"markup.raw.inline" = { fg = "green" }
+"markup.raw.block" = { fg = "green" }
+"markup.quote" = { fg = "dim" }
+"markup.list" = { fg = "red" }
+
+"diff.plus" = { fg = "green" }
+"diff.minus" = { fg = "red" }
+"diff.delta" = { fg = "yellow" }
+"diff.plus.gutter" = { fg = "gutter-added" }
+"diff.minus.gutter" = { fg = "gutter-deleted" }
+"diff.delta.gutter" = { fg = "gutter-modified" }
+
+"diagnostic.error".underline = { color = "error", style = "curl" }
+"diagnostic.warning".underline = { color = "orange", style = "curl" }
+"diagnostic.info".underline = { color = "blue", style = "curl" }
+"diagnostic.hint".underline = { color = "cyan", style = "curl" }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+"error" = { fg = "red" }
+"warning" = { fg = "orange" }
+"info" = { fg = "blue" }
+"hint" = { fg = "cyan" }
+
+"ui.background" = { bg = "bg" }
+"ui.background.separator" = { fg = "border" }
+"ui.gutter" = { bg = "bg" }
+"ui.gutter.selected" = { bg = "cursorline" }
+
+"ui.text" = { fg = "fg" }
+"ui.text.focus" = { fg = "fg-bright" }
+"ui.text.inactive" = { fg = "comment" }
+"ui.text.directory" = { fg = "blue" }
+"ui.text.info" = { fg = "fg" }
+
+"ui.linenr" = { fg = "linenr" }
+"ui.linenr.selected" = { fg = "fg" }
+
+"ui.cursor" = { fg = "bg", bg = "cursor" }
+"ui.cursor.primary" = { fg = "bg", bg = "cursor" }
+"ui.cursor.match" = { bg = "bracket" }
+"ui.cursorline.primary" = { bg = "cursorline" }
+"ui.cursorcolumn.primary" = { bg = "cursorline" }
+
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.highlight" = { bg = "selected" }
+"ui.highlight.frameline" = { bg = "gutter-deleted" }
+
+"ui.virtual.ruler" = { bg = "ruler" }
+"ui.virtual.whitespace" = { fg = "whitespace" }
+"ui.virtual.indent-guide" = { fg = "indent" }
+"ui.virtual.wrap" = { fg = "indent" }
+"ui.virtual.inlay-hint" = { fg = "fg", bg = "cursorline" }
+"ui.virtual.jump-label" = { fg = "purple", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "fg-status", bg = "bg" }
+"ui.statusline.inactive" = { fg = "comment", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "blue", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "green", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "purple", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "border" }
+
+"ui.bufferline" = { fg = "comment", bg = "tab-inactive" }
+"ui.bufferline.active" = { fg = "tab-active-fg", bg = "tab-active", underline = { color = "tab-active-border", style = "line" } }
+"ui.bufferline.background" = { bg = "tab-inactive" }
+
+"ui.popup" = { fg = "fg", bg = "panel" }
+"ui.popup.info" = { fg = "fg", bg = "panel" }
+"ui.window" = { fg = "panel-border" }
+"ui.help" = { fg = "fg", bg = "panel" }
+
+"ui.menu" = { fg = "fg", bg = "panel" }
+"ui.menu.selected" = { fg = "fg-bright", bg = "selected" }
+"ui.menu.scroll" = { fg = "border", bg = "panel" }
+
+"ui.picker.header" = { fg = "comment" }
+"ui.picker.header.column" = { fg = "comment" }
+"ui.picker.header.column.active" = { fg = "fg-bright", modifiers = ["bold"] }
+
+"ui.debug" = { fg = "red" }
+"ui.debug.breakpoint" = { fg = "error" }
+"ui.debug.active" = { fg = "orange" }
+
+[palette]
+
+red = "#e06c75"
+green = "#98c379"
+yellow = "#e5c07b"
+orange = "#d19a66"
+blue = "#61afef"
+purple = "#c678dd"
+cyan = "#56b6c2"
+
+fg = "#abb2bf"        # editor.foreground
+fg-bright = "#d7dae0" # list.activeSelectionForeground
+fg-status = "#9da5b4" # statusBar.foreground
+comment = "#7f848e"   # comment
+dim = "#5c6370"       # markup.quote.markdown
+linenr = "#667187"    # editorLineNumber.foreground
+
+bg = "#16191d"           # editor.background
+panel = "#1e2227"        # editorWidget.background
+panel-border = "#181a1f" # editorWidget/suggest border
+cursorline = "#2c313c"   # editor.lineHighlightBackground
+selected = "#2c313a"     # list.activeSelectionBackground
+selection = "#343c4b"    # editor.selectionBackground #67769660, blended
+border = "#3e4452"       # panel.border
+bracket = "#515a6b"      # editorBracketMatch.background
+indent = "#3b4048"       # editorIndentGuide.background1
+ruler = "#2c3035"        # editorRuler.foreground #abb2bf26, blended
+whitespace = "#303337"   # editorWhitespace.foreground #ffffff1d, blended
+cursor = "#528bff"       # editorCursor.foreground
+
+tab-active = "#23272e"
+tab-inactive = "#16191d"
+tab-active-fg = "#dcdcdc"
+tab-active-border = "#b4b4b4"
+
+error = "#c24038"           # editorError.foreground
+gutter-added = "#109868"    # editorGutter.addedBackground
+gutter-modified = "#948b60" # editorGutter.modifiedBackground
+gutter-deleted = "#9a353d"  # editorGutter.deletedBackground

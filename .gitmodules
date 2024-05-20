@@ -1,0 +1,3 @@
+[submodule "vscode/vscode-helix"]
+	path = vscode/vscode-helix
+	url = https://github.com/z-riley/vscode-helix.git

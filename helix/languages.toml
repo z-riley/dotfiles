@@ -1,0 +1,60 @@
+[[language]]
+name = "python"
+language-servers = ["pylsp"]
+
+[language-server.pylsp.config.pylsp]
+plugins.pylsp_mypy.enabled = true
+plugins.pylsp_mypy.live_mode = true
+
+[[language]]
+name = "go"
+auto-format = true
+formatter = { command = "goimports" }
+
+[language-server.gopls]
+command = "gopls"
+config = { "local" = "goimports", "semanticTokens" = true, "staticcheck" = true, "verboseOutput" = true, "analyses" = { "fieldalignment" = false, "nilness" = true, unusedparams = true, unusedwrite = true, useany = true }, usePlaceholders = true, completeUnimported = true, hints = { "assignVariableType" = true, "compositeLiteralFields" = true, "compositeLiteralTypes" = true, "constantValues" = true, "functionTypeParameters" = true, "parameterNames" = true, "rangeVariableTypes" = true } }
+
+[language-server.golangci-lint-lsp.config]
+command = ["golangci-lint", "run", "--path-mode=abs", "--fast-only", "--issues-exit-code=1", "--new-from-rev=main"]
+
+[[language]]
+name = "rust"
+auto-format = true
+# formatter = { command = "rustfmt", args = ["--edition", "2021"] }
+
+[language-server.rust-analyzer.config.check]
+command = "clippy"
+
+# [language-server.rust-analyzer.config.inlayHints]
+# bindingModeHints.enable = true
+# closureCaptureHints.enable = true
+# closureReturnTypeHints.enable = "always"
+# discriminantHints.enable = "always"
+# # expressionAdjustmentHints.enable = "always"
+# genericParameterHints = { const.enable = true, type.enable = true }
+# # lifetimeElisionHints = { enable = "always", useParameterNames = true }
+
+[language-server]
+omnisharp = { command = "OmniSharp", args = [ "--languageserver" ] }
+yaml-language-server = { command = "yaml-language-server", args = ["--stdio"] }
+
+[[langauge]]
+name = "c-sharp"
+scope = "source.csharp"
+injection-regex = "c-?sharp"
+file-types = ["cs", "csx", "cake"]
+roots = ["sln", "csproj"]
+comment-token = "//"
+block-comment-tokens = { start = "/*", end = "*/" }
+indent = { tab-width = 4, unit = "\t" }
+language-servers = ["omnisharp"]
+
+[[language]]
+name = "yaml"
+scope = "source.yaml"
+file-types = [ "yml", "yaml", ]
+comment-token = "#"
+indent = { tab-width = 2, unit = "  " }
+language-servers = [ "yaml-language-server", "ansible-language-server" ]
+injection-regex = "yml|yaml"
